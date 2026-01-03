@@ -1,0 +1,8 @@
+﻿{
+  "short_name": "SubstanzTracker",
+  "name": "Substanz-Tagebuch",
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#0f172a",
+  "background_color": "#0f172a"
+}
